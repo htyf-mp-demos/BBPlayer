@@ -1,0 +1,37 @@
+[
+  {
+    "name": "jpeg-js",
+    "version": "0.4.4",
+    "entry": "lib/decoder.js",
+    "sha256": "a3f175fd6f62d142aad94d3bd90f3a30be4e076baf9b6a6fa31c8e84d9d4aa9f",
+    "license": "BSD-3-Clause AND Apache-2.0"
+  },
+  {
+    "name": "@vibrant/quantizer-mmcq",
+    "version": "4.0.4",
+    "entry": "dist/esm/index.js",
+    "sha256": "b98a679aba8e560b1298e9c343208593472b25b56ca10b773d7e84c1780ef435",
+    "license": "MIT"
+  },
+  {
+    "name": "@vibrant/generator-default",
+    "version": "4.0.4",
+    "entry": "dist/esm/index.js",
+    "sha256": "d563d22a39761684d12639aae73d67ceed0efd24fd2b7cb7f9958db38c4c9096",
+    "license": "MIT"
+  },
+  {
+    "name": "@vibrant/color",
+    "version": "4.0.4",
+    "entry": "dist/esm/index.js",
+    "sha256": "a3a173660019dbdd32b813e8793dcc6e9aca033fc8fc85ad2364da85c532ccf1",
+    "license": "MIT"
+  },
+  {
+    "name": "@vibrant/image",
+    "version": "4.0.4",
+    "entry": "dist/esm/index.js",
+    "sha256": "8dd47a9595dc2dc38161d2b145e42de960c7ff437925c36c3b6f0d810632349a",
+    "license": "MIT"
+  }
+]

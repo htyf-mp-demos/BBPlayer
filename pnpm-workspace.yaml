@@ -1,0 +1,48 @@
+packages:
+  - packages/*
+allowBuilds:
+  '@htyf-mp/js-sdk': true
+  react-native-nitro-http-server: true
+  '@sentry/cli': true
+  esbuild: true
+  lefthook: true
+  protobufjs: true
+  sharp: true
+  unrs-resolver: true
+  workerd: true
+  dtrace-provider: true
+  '@fails-components/webtransport-transport-http3-quiche': true
+  node-pty: true
+  tree-sitter: true
+  tree-sitter-javascript: true
+  tree-sitter-typescript: true
+  '@parcel/watcher': true
+  re2: true
+minimumReleaseAgeExclude:
+  - '@astrojs/internal-helpers@0.13.2'
+  - '@astrojs/markdown-remark@7.3.7'
+  - '@astrojs/markdown-satteri@0.4.8'
+  - '@astrojs/runtime@0.1.0'
+  - '@astrojs/vite-plugin-astro@0.1.1'
+  - astro@7.4.10
+  - miniflare@5.20261110.0-beta
+  - wrangler@4.160.0
+patchedDependencies:
+  'react-native-reanimated@4.8.1': patches/react-native-reanimated@4.8.1.patch
+  '@htyf-mp/cli@0.7.20': patches/@htyf-mp__cli@0.7.20.patch
+  '@react-native-masked-view/masked-view': patches/@react-native-masked-view__masked-view.patch
+  metro-runtime@0.87.2: patches/metro-runtime@0.87.2.patch
+  metro@0.87.2: patches/metro@0.87.2.patch
+  react-native-gesture-handler@3.5.1: patches/react-native-gesture-handler@3.5.1.patch
+  react-native-pager-view@10.0.3: patches/react-native-pager-view@10.0.3.patch
+  react-native-paper@5.15.4: patches/react-native-paper@5.15.4.patch
+  react-native-screens@4.31.0: patches/react-native-screens@4.31.0.patch
+overrides:
+  '@react-native/eslint-config>eslint-plugin-ft-flow': 3.0.11
+  'expo-module-scripts>jest-watch-typeahead': 3.0.1
+  'jest-expo>jest-watch-typeahead': 3.0.1
+  'expo-router>@expo/metro-runtime': 58.0.19
+packageExtensions:
+  'expo-module-scripts@56.0.2':
+    dependencies:
+      prettier: 3.9.10

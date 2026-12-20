@@ -1,0 +1,13 @@
+{
+	"compilerOptions": {
+		"target": "es2017",
+		"module": "commonjs",
+		"declaration": true,
+		"outDir": "./dist",
+		"rootDir": "./src",
+		"strict": true,
+		"skipLibCheck": true,
+		"exactOptionalPropertyTypes": false
+	},
+	"exclude": ["demo", "dist", "test", "node_modules"]
+}

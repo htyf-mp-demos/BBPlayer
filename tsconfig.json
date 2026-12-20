@@ -1,0 +1,69 @@
+{
+  "extends": "@react-native/typescript-config",
+  "compilerOptions": {
+    "composite": true,
+    "noEmit": true,
+    "types": [
+      "jest"
+    ],
+    "paths": {
+      "@/*": [
+        "./src/*"
+      ],
+      "react": [
+        "./node_modules/@types/react/index.d.ts"
+      ],
+      "react-native": [
+        "./node_modules/react-native/types_generated/index.d.ts"
+      ],
+      "react-native-paper": [
+        "./node_modules/react-native-paper/lib/typescript/index.d.ts"
+      ],
+      "react-native-gesture-handler": [
+        "./node_modules/react-native-gesture-handler/lib/typescript/index.d.ts"
+      ],
+      "react-native-reanimated": [
+        "./node_modules/react-native-reanimated/lib/typescript/index.d.ts"
+      ],
+      "react-native-worklets": [
+        "./node_modules/react-native-worklets/lib/typescript/index.d.ts"
+      ],
+      "@bbplayer/splash": [
+        "./node_modules/@bbplayer/splash/src/index.ts"
+      ],
+      "@shopify/react-native-skia": [
+        "./node_modules/@shopify/react-native-skia/lib/typescript/index.d.ts"
+      ],
+      "expo": [
+        "./node_modules/expo/build/Expo.d.ts"
+      ],
+      "expo-modules-core": [
+        "./node_modules/expo-modules-core/build/index.d.ts"
+      ],
+      "dayjs": [
+        "./node_modules/dayjs/index.d.ts"
+      ],
+      "dayjs/*": [
+        "./node_modules/dayjs/*"
+      ]
+    }
+  },
+  "include": [
+    "**/*.ts",
+    "**/*.tsx",
+    "../../../github/BBPlayer/apps/mobile/src/lib/api/bilibili/garb.ts",
+    "../../../github/BBPlayer/apps/mobile/src/types/apis/garb.ts",
+    "../../../github/BBPlayer/apps/mobile/src/types/apis/bilibili.ts",
+    "../../../github/BBPlayer/apps/mobile/src/utils/color.ts",
+    "../../../github/BBPlayer/apps/mobile/src/features/playlist/resume/ResumeCard.tsx",
+    "../../../github/BBPlayer/apps/mobile/src/theme/dimensions.ts",
+    "../../../github/BBPlayer/apps/mobile/src/features/player/components/lyrics/LyricLineItem.tsx",
+    "../../../github/BBPlayer/apps/mobile/src/features/player/components/lyrics/KaraokeWord.tsx",
+    "../../../github/BBPlayer/apps/mobile/src/hooks/ui/useDeferredSheetAction.ts",
+    "../../../github/BBPlayer/apps/mobile/src/utils/time.ts"
+  ],
+  "exclude": [
+    "**/node_modules",
+    "**/Pods"
+  ]
+}

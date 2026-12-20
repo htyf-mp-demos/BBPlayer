@@ -1,0 +1,12 @@
+diff --git a/src/build.mjs b/src/build.mjs
+--- a/src/build.mjs
++++ b/src/build.mjs
+@@ -324,7 +324,7 @@ export async function build(options = {}) {
+       Logger.info('使用 React Native 构建小程序包...');
+       
+       // 计算 react-native CLI 路径
+-      const reactNativePath = path.resolve(__dirname, '../../../.bin/react-native');
++      const reactNativePath = path.resolve(PROJECT_ROOT, 'node_modules/react-native/cli.js');
+       const entryFile = newAppInfo.entry
+         ? path.resolve(PROJECT_ROOT, newAppInfo.entry)
+         : rootIndexPath;

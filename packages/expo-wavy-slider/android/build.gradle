@@ -1,0 +1,47 @@
+buildscript {
+  repositories {
+    mavenCentral()
+  }
+  dependencies {
+    classpath("org.jetbrains.kotlin.plugin.compose:org.jetbrains.kotlin.plugin.compose.gradle.plugin:${kotlinVersion}")
+  }
+}
+
+apply plugin: 'com.android.library'
+apply plugin: 'expo-module-gradle-plugin'
+apply plugin: 'org.jetbrains.kotlin.plugin.compose'
+
+import groovy.json.JsonSlurper
+
+def packageJsonFile = new File(projectDir, '../package.json')
+def packageJson = new JsonSlurper().parseText(packageJsonFile.text)
+
+group = 'expo.modules.wavyslider'
+version = packageJson.version
+
+android {
+    namespace "expo.modules.wavyslider"
+    defaultConfig {
+        versionCode 1
+        versionName packageJson.version
+    }
+    buildFeatures {
+        compose true
+    }
+    sourceSets {
+        main.assets.srcDirs += ['third-party']
+    }
+    lintOptions {
+        abortOnError false
+    }
+}
+
+dependencies {
+    implementation project(':bbplayer-native')
+    implementation 'com.facebook.react:react-android'
+    // Keep Compose aligned with @expo/ui in Expo SDK 58.
+    implementation 'androidx.compose.foundation:foundation-android:1.12.1'
+    implementation 'androidx.compose.ui:ui-android:1.12.1'
+    implementation 'androidx.compose.material3:material3:1.5.0-beta01'
+    implementation 'androidx.compose.material3:material3-android:1.5.0-beta01'
+}
